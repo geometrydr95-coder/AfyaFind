@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Location Pin -->
+    <path
+        android:fillColor="#1B6CA8"
+        android:pathData="M54,20c-13.8,0-25,11.2-25,25c0,17.5,25,43,25,43s25-25.5,25-43C79,31.2,67.8,20,54,20z"/>
+    <!-- Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,35h-6v7h-6v6h6v7h6v-7h6v-6h-6z"/>
+</vector>

@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">AfyaFind</string>
+    <string name="tagline">Afya Yako. Inapatikana Haraka.</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Afya Yako. Inapatikana Haraka.</string>
+
+    <!-- Onboarding Screen -->
+    <string name="onboarding_skip">Ruka</string>
+    <string name="onboarding_next">Mbele</string>
+    <string name="onboarding_get_started">Anza</string>
+    <string name="onboarding_title_1">Tafuta Kliniki Karibu Nawe</string>
+    <string name="onboarding_subtitle_1">Gundua zahanati za bei nafuu kote Kenya papo hapa</string>
+    <string name="onboarding_title_2">Kuaminiwa &amp; Kuthibitishwa</string>
+    <string name="onboarding_subtitle_2">Zahanati zilizoidhinishwa na jamii zikiwa sahihi</string>
+    <string name="onboarding_title_3">Saidia Jamii Yako</string>
+    <string name="onboarding_subtitle_3">Wasilisha zahanati katika eneo lako ili kusaidia wengine</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_login_tab">Ingia</string>
+    <string name="auth_register_tab">Jisajili</string>
+    <string name="auth_email_hint">Barua pepe</string>
+    <string name="auth_password_hint">Nywila</string>
+    <string name="auth_forgot_password">Umesahau nywila?</string>
+    <string name="auth_login_btn">Ingia na Barua pepe</string>
+    <string name="auth_fullname_hint">Jina Kamili</string>
+    <string name="auth_confirm_password_hint">Thibitisha Nywila</string>
+    <string name="auth_register_btn">Jisajili</string>
+    <string name="auth_error_passwords_dont_match">Nywila hazilingani</string>
+    <string name="auth_error_invalid_email">Muundo wa barua pepe si sahihi</string>
+    <string name="auth_error_empty_fields">Tafadhali jaza sehemu zote</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Habari, %1$s 👋</string>
+    <string name="home_sub_greeting">Tafuta kliniki karibu nawe</string>
+    <string name="home_search_hint">Tafuta kliniki, huduma, au maeneo...</string>
+    <string name="home_filter_all">Zote</string>
+    <string name="home_filter_general">Jumla</string>
+    <string name="home_filter_dental">Meno</string>
+    <string name="home_filter_maternity">Uzazi</string>
+    <string name="home_filter_eye">Macho</string>
+    <string name="home_filter_pharmacy">Dawa</string>
+    <string name="home_empty_clinics">Hakuna kliniki zilizopatikana</string>
+
+    <!-- Clinic Detail Screen -->
+    <string name="clinic_detail_open">Wazi</string>
+    <string name="clinic_detail_closed">Imefungwa</string>
+    <string name="clinic_detail_cost">KSh %1$d - %2$d</string>
+    <string name="clinic_detail_services_title">Huduma Zinazotolewa</string>
+    <string name="clinic_detail_about_title">Kuhusu</string>
+    <string name="clinic_detail_contact_title">Mawasiliano</string>
+    <string name="clinic_detail_call_btn">Piga Simu</string>
+    <string name="clinic_detail_whatsapp_btn">WhatsApp</string>
+    <string name="clinic_detail_directions_btn">Pata Maelekezo</string>
+    <string name="clinic_detail_submitted_by">Imewasilishwa na: %1$s</string>
+
+    <!-- Submit Clinic Screen -->
+    <string name="submit_clinic_title">Ongeza Kliniki</string>
+    <string name="submit_clinic_subtitle">Saidia jamii yako kupata huduma za afya</string>
+    <string name="submit_name_hint">Jina la Kliniki</string>
+    <string name="submit_county_hint">Chagua Kaunti</string>
+    <string name="submit_town_hint">Mji / Eneo</string>
+    <string name="submit_services_hint">Huduma Zinazotolewa</string>
+    <string name="submit_min_cost_hint">Gharama ya Chini (KSh)</string>
+    <string name="submit_max_cost_hint">Gharama ya Juu (KSh)</string>
+    <string name="submit_phone_hint">Nambari ya Simu</string>
+    <string name="submit_hours_hint">Saa za Kazi (k.m. Juma-Ijumaa, 8AM - 5PM)</string>
+    <string name="submit_desc_hint">Maelezo</string>
+    <string name="submit_upload_photo">Pakia Picha</string>
+    <string name="submit_btn">Wasilisha Kliniki</string>
+    <string name="submit_success">Kliniki imewasilishwa kwa mafanikio!</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_submitted">Zilizowasilishwa</string>
+    <string name="profile_verified">Zilizoidhinishwa</string>
+    <string name="profile_pending">Zinasubiri</string>
+    <string name="profile_my_submissions">Mawasilisho Yangu</string>
+    <string name="profile_edit_btn">Badilisha Wasifu</string>
+    <string name="profile_logout_btn">Ondoka</string>
+    <string name="profile_status_verified">Imeidhinishwa</string>
+    <string name="profile_status_pending">Inasubiri</string>
+    <string name="profile_status_rejected">Imekataliwa</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_language_title">Lugha / Language</string>
+    <string name="settings_theme_title">Mandhari / Theme</string>
+    <string name="settings_theme_light">Mwanga</string>
+    <string name="settings_theme_dark">Giza</string>
+    <string name="settings_about_title">Kuhusu</string>
+    <string name="settings_made_with">Imetengenezwa na ❤️ kwa ajili ya Kenya</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Nyumbani</string>
+    <string name="nav_search">Tafuta</string>
+    <string name="nav_submit">Wasilisha</string>
+    <string name="nav_profile">Wasifu</string>
+    <string name="nav_settings">Mipangilio</string>
+
+</resources>

@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">AfyaFind</string>
+    <string name="tagline">Your Health. Found Fast.</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_tagline">Your Health. Found Fast.</string>
+
+    <!-- Onboarding Screen -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Find Clinics Near You</string>
+    <string name="onboarding_subtitle_1">Discover affordable clinics across Kenya instantly</string>
+    <string name="onboarding_title_2">Trusted &amp; Verified</string>
+    <string name="onboarding_subtitle_2">Community-submitted clinics reviewed for accuracy</string>
+    <string name="onboarding_title_3">Help Your Community</string>
+    <string name="onboarding_subtitle_3">Submit clinics in your area to help others</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_login_tab">Login</string>
+    <string name="auth_register_tab">Register</string>
+    <string name="auth_email_hint">Email</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_login_btn">Login with Email</string>
+    <string name="auth_fullname_hint">Full Name</string>
+    <string name="auth_confirm_password_hint">Confirm Password</string>
+    <string name="auth_register_btn">Register</string>
+    <string name="auth_error_passwords_dont_match">Passwords do not match</string>
+    <string name="auth_error_invalid_email">Invalid email format</string>
+    <string name="auth_error_empty_fields">Please fill all fields</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Hello, %1$s 👋</string>
+    <string name="home_sub_greeting">Find a clinic near you</string>
+    <string name="home_search_hint">Search clinics, services, or areas...</string>
+    <string name="home_filter_all">All</string>
+    <string name="home_filter_general">General</string>
+    <string name="home_filter_dental">Dental</string>
+    <string name="home_filter_maternity">Maternity</string>
+    <string name="home_filter_eye">Eye</string>
+    <string name="home_filter_pharmacy">Pharmacy</string>
+    <string name="home_empty_clinics">No clinics found</string>
+
+    <!-- Clinic Detail Screen -->
+    <string name="clinic_detail_open">Open</string>
+    <string name="clinic_detail_closed">Closed</string>
+    <string name="clinic_detail_cost">KSh %1$d - %2$d</string>
+    <string name="clinic_detail_services_title">Services Offered</string>
+    <string name="clinic_detail_about_title">About</string>
+    <string name="clinic_detail_contact_title">Contact</string>
+    <string name="clinic_detail_call_btn">Call</string>
+    <string name="clinic_detail_whatsapp_btn">WhatsApp</string>
+    <string name="clinic_detail_directions_btn">Get Directions</string>
+    <string name="clinic_detail_submitted_by">Submitted by: %1$s</string>
+
+    <!-- Submit Clinic Screen -->
+    <string name="submit_clinic_title">Add a Clinic</string>
+    <string name="submit_clinic_subtitle">Help your community find healthcare</string>
+    <string name="submit_name_hint">Clinic Name</string>
+    <string name="submit_county_hint">Select County</string>
+    <string name="submit_town_hint">Town / Area</string>
+    <string name="submit_services_hint">Services Offered</string>
+    <string name="submit_min_cost_hint">Min Cost (KSh)</string>
+    <string name="submit_max_cost_hint">Max Cost (KSh)</string>
+    <string name="submit_phone_hint">Phone Number</string>
+    <string name="submit_hours_hint">Working Hours (e.g. Mon-Fri, 8AM - 5PM)</string>
+    <string name="submit_desc_hint">Description</string>
+    <string name="submit_upload_photo">Upload Photo</string>
+    <string name="submit_btn">Submit Clinic</string>
+    <string name="submit_success">Clinic submitted successfully!</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_submitted">Submitted</string>
+    <string name="profile_verified">Verified</string>
+    <string name="profile_pending">Pending</string>
+    <string name="profile_my_submissions">My Submissions</string>
+    <string name="profile_edit_btn">Edit Profile</string>
+    <string name="profile_logout_btn">Logout</string>
+    <string name="profile_status_verified">Verified</string>
+    <string name="profile_status_pending">Pending</string>
+    <string name="profile_status_rejected">Rejected</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_title">Language / Lugha</string>
+    <string name="settings_theme_title">Theme / Mandhari</string>
+    <string name="settings_theme_light">Light Mode</string>
+    <string name="settings_theme_dark">Dark Mode</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_made_with">Made with ❤️ for Kenya</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_submit">Submit</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+</resources>
